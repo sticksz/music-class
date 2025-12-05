@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harmony Music Academy - Learn Music with Passion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🎵 Harmony Music Academy</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Discover Your Musical Journey</h1>
+        <p>Professional music instruction for all ages and skill levels</p>
+        <button class="cta-button" onclick="scrollToSection('courses')">Explore Courses</button>
+    </section>
+
+    <div class="container" id="courses">
+        <h2 class="section-title">Our Music Courses</h2>
+        <div class="courses-grid">
+            <div class="course-card" onclick="showModal('Piano')">
+                <div class="course-icon">🎹</div>
+                <h3>Piano Lessons</h3>
+                <p>Master the keys with our comprehensive piano program. From beginners to advanced players.</p>
+                <div class="course-price">$50/hour</div>
+            </div>
+            <div class="course-card" onclick="showModal('Guitar')">
+                <div class="course-icon">🎸</div>
+                <h3>Guitar Lessons</h3>
+                <p>Learn acoustic or electric guitar with experienced instructors. Rock, jazz, and classical styles.</p>
+                <div class="course-price">$45/hour</div>
+            </div>
+            <div class="course-card" onclick="showModal('Violin')">
+                <div class="course-icon">🎻</div>
+                <h3>Violin Lessons</h3>
+                <p>Classical and contemporary violin instruction for all ages. Build technique and musicality.</p>
+                <div class="course-price">$55/hour</div>
+            </div>
+            <div class="course-card" onclick="showModal('Drums')">
+                <div class="course-icon">🥁</div>
+                <h3>Drum Lessons</h3>
+                <p>Develop rhythm and coordination. Learn various styles from rock to jazz.</p>
+                <div class="course-price">$50/hour</div>
+            </div>
+            <div class="course-card" onclick="showModal('Voice')">
+                <div class="course-icon">🎤</div>
+                <h3>Voice Training</h3>
+                <p>Professional vocal coaching to improve technique, range, and performance skills.</p>
+                <div class="course-price">$60/hour</div>
+            </div>
+            <div class="course-card" onclick="showModal('Theory')">
+                <div class="course-icon">📖</div>
+                <h3>Music Theory</h3>
+                <p>Understand the language of music. Perfect for composers and serious musicians.</p>
+                <div class="course-price">$40/hour</div>
+            </div>
+        </div>
+    </div>
+
+    <section class="features" id="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">👨‍🏫</div>
+                    <h3>Expert Instructors</h3>
+                    <p>Learn from professional musicians with years of teaching experience</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">📅</div>
+                    <h3>Flexible Scheduling</h3>
+                    <p>Book lessons at times that work for your busy lifestyle</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Performance Opportunities</h3>
+                    <p>Regular recitals and concerts to showcase your progress</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Personalized Learning</h3>
+                    <p>Customized curriculum tailored to your goals and interests</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <h2>Ready to Start Your Musical Journey?</h2>
+        <p>Get in touch with us today for a free trial lesson!</p>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="tel" placeholder="Phone Number" required>
+            <textarea placeholder="Tell us about your musical interests..." required></textarea>
+            <button type="submit" class="submit-button">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Harmony Music Academy. All rights reserved.</p>
+        <p>📧 hoseaisa2783@gmail.com | 📞+234(0)9161282666</p>
+    </footer>
+
+    <div id="modal" class="modal" onclick="closeModal(event)">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalContent"></p>
+            <button class="cta-button" onclick="scrollToSection('contact'); closeModal();">Enroll Now</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
